@@ -8,26 +8,17 @@
   "sus": "ok",
   "usti": "ok"
  },
- "datum": "2026-11-30",
- "zjisteno": "2026-11-30T14:24:15.492Z",
+ "datum": "2026-12-01",
+ "zjisteno": "2026-12-01T21:58:15.300Z",
  "ok": true,
  "problemy": [],
  "info": [
   {
-   "t": "Lov ryb dnes zakázán bez upřesnění, popis potvrzuje celý revír (chovný / CHRO): 22 revírů"
-  },
-  {
-   "t": "Lov ryb dnes zakázán bez upřesnění a popis to výslovně nepotvrzuje (10) – ověřit u svazu, zda jde o celý revír",
+   "t": "Lov ryb dnes zakázán bez upřesnění a popis to výslovně nepotvrzuje (4) – ověřit u svazu, zda jde o celý revír",
    "x": [
-    "BÍLINA 9",
-    "DESNÁ 1",
     "KOUŘIMKA 2 A",
-    "KRUPÁ 2",
-    "MALÁ ÚPA 1",
-    "OPAVA 9 P",
     "PORUBKA 1",
     "RYBNÍK VÁCLAV",
-    "VELKÁ ÚPA 1",
     "VELKÝ RYBNÍK"
    ]
   },
@@ -48,9 +39,8 @@
    ]
   },
   {
-   "t": "Poznej rybu: povinnost ponechat vyčtená z upřesnění lovné míry (2316 řádků, 5 různých znění)",
+   "t": "Poznej rybu: povinnost ponechat vyčtená z upřesnění lovné míry (4 řádků, 4 různých znění)",
    "x": [
-    "2312× „povinnost ponechat si“",
     "1× „Po ulovení se nesmí vrátit zpět do rybářského revíru.“",
     "1× „Úlovek sumečka amerického nesmí být vrácen zpět do revíru.“",
     "1× „Ulovená štika se nevrací zpět do revíru! Štiku ulovenou v době hájení či podměrečnou přenést do řeky“",
@@ -156,8 +146,9 @@
    ]
   },
   {
-   "t": "Zarybnění: zpráva svazu jmenuje vodu, ale aplikace ji nepřiřadila k revíru (1) – je jen dole ve „Zprávách svazů“",
+   "t": "Zarybnění: zpráva svazu jmenuje vodu, ale aplikace ji nepřiřadila k revíru (2) – je jen dole ve „Zprávách svazů“",
    "x": [
+    "2026-12-01 Středočeský: Vysazení duháků a sivenů do Světlé | Světlé → možná Světlá nad Sázavou (M); Světlá → možná Světlá nad Sázavou (M)",
     "2026-10-31 Středočeský: Do Světlé vysazeni duháci a siveni | Světlá → možná Světlá nad Sázavou (M)"
    ]
   },
