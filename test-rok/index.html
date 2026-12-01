@@ -320,7 +320,8 @@ ul.plain li{margin:3px 0}
 .morenear .chips{display:flex;flex-wrap:wrap;gap:6px}.morenear .chip{font:inherit;font-size:14px;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;text-align:left}
 </style>
 </head>
-<body><div style="background:#b3261e;color:#fff;text-align:center;font:700 14px system-ui;padding:6px">TESTOVACÍ VERZE – Můj rybářský rok (neveřejné)</div>
+<body><div id="testBar" style="background:#b3261e;color:#fff;text-align:center;font:700 14px system-ui;padding:8px 10px">TESTOVACÍ VERZE – Můj rybářský rok (neveřejné)
+<div style="display:flex;gap:8px;justify-content:center;margin-top:8px;flex-wrap:wrap"><button type="button" onclick="testOpen('rokPanel')" style="font:700 15px system-ui;padding:10px 14px;border:0;border-radius:10px;background:#fff;color:#b3261e">📅 Můj rybářský rok</button><button type="button" onclick="testOpen('sendMe')" style="font:700 15px system-ui;padding:10px 14px;border:0;border-radius:10px;background:#fff;color:#b3261e">✍️ Zapsat úlovek</button></div></div>
 <div class="wrap">
   <header class="mast">
     <svg class="topo" viewBox="0 0 400 160" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2">
@@ -2116,5 +2117,11 @@ if(false){
 })();
 </script>
 
+<script>
+function testOpen(id){ try{ const cp=document.getElementById("catchPanel"); if(cp.hidden) document.getElementById("catchBtn").click();
+  const sub=document.getElementById(id); if(!sub||sub.hidden) document.getElementById(id==="rokPanel"?"cRokBtn":"cMeBtn").click();
+  setTimeout(()=>{ const el=document.getElementById(id); el&&el.scrollIntoView({behavior:"smooth",block:"start"}); },400); }catch(e){ console.log(e); } }
+window.addEventListener("load",()=>setTimeout(()=>{ if(!location.hash.startsWith("#rok=")) testOpen("rokPanel"); },1500));
+</script>
 </body>
 </html>
