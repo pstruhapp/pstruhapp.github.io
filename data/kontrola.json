@@ -8,8 +8,8 @@
   "sus": "ok",
   "usti": "ok"
  },
- "datum": "2026-12-09",
- "zjisteno": "2026-12-09T17:21:39.122Z",
+ "datum": "2026-12-10",
+ "zjisteno": "2026-12-10T18:54:30.332Z",
  "ok": true,
  "problemy": [],
  "info": [
@@ -148,7 +148,7 @@
   {
    "t": "Zarybnění: zpráva svazu jmenuje vodu, ale aplikace ji nepřiřadila k revíru (3) – je jen dole ve „Zprávách svazů“",
    "x": [
-    "2026-12-04 Středočeský: Dnešní vysazení duháků do Božkova | Božkova → možná BOŽKOV (P), BOŽKOV (M); Božkov → možná BOŽKOV (P), BOŽKOV (M)",
+    "2026-12-04 Středočeský: Dnešní vysazení duháků do Božkova | Božkova → možná BOŽKOV (M), BOŽKOV (P); Božkov → možná BOŽKOV (M), BOŽKOV (P)",
     "2026-12-01 Středočeský: Vysazení duháků a sivenů do Světlé | Světlé → možná Světlá nad Sázavou (M); Světlá → možná Světlá nad Sázavou (M)",
     "2026-10-31 Středočeský: Do Světlé vysazeni duháci a siveni | Světlá → možná Světlá nad Sázavou (M)"
    ]
@@ -164,8 +164,9 @@
    ]
   },
   {
-   "t": "Aktuality: 15 zpráv z RIS se do aplikace nedostalo (žádný štítek) – zkontrolovat, jestli nebylo něco důležitého",
+   "t": "Aktuality: 16 zpráv z RIS se do aplikace nedostalo (žádný štítek) – zkontrolovat, jestli nebylo něco důležitého",
    "x": [
+    "2026-12-10 Zasedal sportovní odbor lovu ryb udicí - přívlač",
     "2026-12-08 Jak si koupit e-povolenku v portálu RIS",
     "2026-11-27 Zasedal sportovní odbor lovu ryb udicí - plavaná",
     "2026-11-26 Proběhlo podzimní zasedání odboru rybolovné techniky",
