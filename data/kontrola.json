@@ -9,9 +9,16 @@
   "usti": "ok"
  },
  "datum": "2026-12-21",
- "zjisteno": "2026-12-21T09:58:07.368Z",
- "ok": true,
- "problemy": [],
+ "zjisteno": "2026-12-21T10:02:29.847Z",
+ "ok": false,
+ "problemy": [
+  {
+   "t": "Mimo pstruhovou sezónu: u 1 pstruhových revírů RIS nebo popis naznačuje lov i v zimě – aplikace tu hlásí „Mimo pstruhovou sezónu“, ověř a případně dopiš výjimku",
+   "x": [
+    "MORÁVKA 1 (473058): RIS lov ryb povolen 2026-01-01–2026-12-31 (Výskyt račího moru. Postupovat dle pokynů k zabránění račího moru - viz soupis r)"
+   ]
+  }
+ ],
  "info": [
   {
    "t": "Lov ryb dnes zakázán bez upřesnění a popis to výslovně nepotvrzuje (4) – ověřit u svazu, zda jde o celý revír",
