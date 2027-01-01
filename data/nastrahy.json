@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-11-03",
+  "aktualizovano": "2027-01-01",
   "pozn": "Katalog typů nástrah pro rady „Nástrahy dnes“. Odkazy vedou na kategorie obchodů (ne na konkrétní kusy). Kontroluje se jednou měsíčně. Pole info = podrobnější popis nástrahy vlastními slovy (fakta mj. z článků CzechNymph, bez převzatých textů a fotek); kontroluje se jednou měsíčně.",
   "typy": {
     "ceska": {
@@ -89,7 +89,7 @@
     "chrostik": {
       "n": "Suchý chrostík",
       "k": "sucha",
-      "vel": "háček 12–14 (srnčí srst nebo CDC)",
+      "vel": "háček 10–16 (srnčí srst nebo CDC)",
       "odkazy": [
         {
           "o": "Czech Nymph",
@@ -100,7 +100,7 @@
           "u": "https://www.muska-vlacka.cz/SUCHE-MUSKY-c108_241_2.htm"
         }
       ],
-      "info": "Suchá muška napodobující dospělého chrostíka se střechovitými křídly. Chrostíci létají hlavně v létě za soumraku a ryby na ně berou prudce, často s cáknutím. Nahazuj ke břehům a pod převislé větve; na rozdíl od jepice můžeš mušku lehce pocukávat, jako by se hmyz snažil vzlétnout. V teplých letních večerech se vyplatí začít kolem šesté a lovit do tmy."
+      "info": "Suchá muška napodobující dospělého chrostíka se střechovitými křídly, vázaná na lehkém háčku zhruba č. 10–16 – menší pro drobné druhy, větší pro velké. Chrostíci žijí skoro na všech našich vodách; hromadně se líhnou hlavně v červnu a v létě za teplých a dusných večerů a ryby na ně berou prudce, často s cáknutím. Nahazuj ke břehům a pod převislé větve. Mušku můžeš nechat volně plout, nebo ji na napnuté šňůře nechat v proudu poskakovat a klouzat po hladině, jako by se hmyz snažil vzlétnout. Barvu vol podle chrostíků na vodě – od tmavě hnědé a černé po skořicovou, béžovou a šedou."
     },
     "emerger": {
       "n": "Emerger (rozenec)",
@@ -144,7 +144,7 @@
           "u": "https://www.tommi-fly.cz/streamery"
         }
       ],
-      "info": "Velká muška, která napodobuje rybku (vranku, střevli), pulce nebo jiného plovoucího živočicha a provokuje dravé ryby pohybem. Na pstruhy se nahazuje napříč nebo šikmo po proudu, nechá se obloukem proplout a pak se stahuje proměnlivou rychlostí – krátkými i dlouhými tahy, občas s pauzou. Větší pstruzi na něj berou hlavně za šera a po vydatném dešti, kdy je voda vyšší a zakalená. Barvy se střídají podle vody: v čiré přírodní olivová a hnědá, v kalné černá nebo kontrastní. Návazec volíš pevnější, protože záběry bývají tvrdé."
+      "info": "Velká muška, která napodobuje rybku (vranku, střevli), pulce nebo jiného plovoucího živočicha a provokuje dravé ryby pohybem. Na pstruhy se nahazuje napříč nebo šikmo po proudu, nechá se obloukem proplout a pak se stahuje proměnlivou rychlostí – krátkými i dlouhými tahy, občas s pauzou. Nejvíc se uplatní na jaře a na podzim; větší pstruzi na něj berou hlavně za šera a po vydatném dešti, kdy je voda vyšší a zakalená. Barvy se střídají podle vody: v čiré přírodní olivová a hnědá, v kalné černá nebo kontrastní. Návazec volíš pevnější, protože záběry bývají tvrdé."
     },
     "rot_m": {
       "n": "Rotačka malá",
@@ -153,11 +153,11 @@
       "odkazy": [
         {
           "o": "Moje přívlač – Mepps",
-          "u": "https://www.mojeprivlac.cz/mepps-rotacni-trpytky/"
+          "u": "https://www.mojeprivlac.cz/rotacni-trpytky-mepps/"
         },
         {
           "o": "Moje přívlač – Blue Fox",
-          "u": "https://www.mojeprivlac.cz/blue-fox-rotacni-trpytky/"
+          "u": "https://www.mojeprivlac.cz/rotacni-trpytky-blue-fox/"
         }
       ],
       "info": "Malá rotačka (velikost lístku 0–1) je univerzální nástraha na pstruhy v potocích a menších řekách. Nahazuj šikmo proti proudu a navíjej jen tak rychle, aby se lístek točil a nástraha šla těsně nade dnem. V čiré nízké vodě rybu nepoleká, za jasna se třpytí stříbrná, za šera a v mírně zakalené vodě je lépe vidět zlatá nebo měděná. Pozor na Rybářský řád: v pstruhovém revíru smí mít nástraha od 1. 9. do 30. 11. jen jeden jednoháček, trojháček je tedy potřeba vyměnit."
@@ -169,11 +169,11 @@
       "odkazy": [
         {
           "o": "Moje přívlač – Mepps",
-          "u": "https://www.mojeprivlac.cz/mepps-rotacni-trpytky/"
+          "u": "https://www.mojeprivlac.cz/rotacni-trpytky-mepps/"
         },
         {
           "o": "Moje přívlač – Blue Fox",
-          "u": "https://www.mojeprivlac.cz/blue-fox-rotacni-trpytky/"
+          "u": "https://www.mojeprivlac.cz/rotacni-trpytky-blue-fox/"
         }
       ],
       "info": "Větší rotačka (lístek 2–3) víc vibruje a ryba ji vycítí postranní čárou i v zakalené nebo vyšší vodě. Hodí se do silnějšího proudu a na větší řeky; veď ji pomaleji u dna, kde se ryby schovávají. Na malou čirou vodu bývá zbytečně hlučná. I zde platí, že od 1. 9. do 30. 11. smí mít nástraha v pstruhovém revíru jen jeden jednoháček."
@@ -185,11 +185,11 @@
       "odkazy": [
         {
           "o": "Moje přívlač – Mepps",
-          "u": "https://www.mojeprivlac.cz/mepps-plandavky/"
+          "u": "https://www.mojeprivlac.cz/plandavky-mepps/"
         },
         {
           "o": "Moje přívlač – Rapala",
-          "u": "https://www.mojeprivlac.cz/rapala-plandavky/"
+          "u": "https://www.mojeprivlac.cz/plandavky-rapala/"
         }
       ],
       "info": "Plandavka (třpytka plandavka) dolétne daleko a rychle se dostane do hloubky, proto se hodí do tůní, hlubších úseků a na nádrže. Nahoď, nech klesnout a veď pomalu s občasným přizvednutím – ryba často zaútočí, když nástraha znovu padá. V plném světle se třpytí jako rybka, v kalné vodě volí zlatou nebo výraznou barvu. Na podzim v pstruhovém revíru nezapomeň na jeden jednoháček."
@@ -197,7 +197,7 @@
     "wobler": {
       "n": "Wobler",
       "k": "privlac",
-      "vel": "3–5 cm, potápivý",
+      "vel": "3–6 cm, potápivý",
       "odkazy": [
         {
           "o": "Moje přívlač",
@@ -213,7 +213,7 @@
       "odkazy": [
         {
           "o": "Moje přívlač",
-          "u": "https://www.mojeprivlac.cz/pstruh/"
+          "u": "https://www.mojeprivlac.cz/gumove-nastrahy-na-pstruhy/"
         }
       ],
       "info": "Měkká nástraha (malá rybka, twister, larva nebo červík) na jigové hlavičce či wolframové kuličce. Dá se vést velmi pomalu poskakováním po dně, proto se hodí do studené vody, kdy ryby nechtějí nic honit, a do hlubších míst. Hmotnost hlavičky volíš podle hloubky a proudu tak, aby nástraha dosáhla dna, ale nezachytávala se. V pstruhovém revíru drž počet háčků podle Rybářského řádu."
@@ -222,14 +222,24 @@
       "n": "Lur / mini-lur",
       "k": "lur",
       "vel": "háček 8–12 (marabu ocásek, např. Cats Whisker, Viva, Cormorant)",
-      "odkazy": [],
+      "odkazy": [
+        {
+          "o": "Czech Nymph",
+          "u": "https://www.czechnymph.cz/cz/e-shop/umele-musky/lury-drazdidla"
+        }
+      ],
       "info": "Lury a mini-lury jsou základní nástrahy pro lov pstruhů na stojatých vodách (nádrže, pstruhové rybníky). Pohyblivý ocásek z marabu se při stahování vlní a dráždí ryby k útoku; čerstvě vysazení duháci na ně reagují zvlášť ochotně. Mezi osvědčené vzory patří např. Cats Whisker, Viva, Montana, Woolly Bugger, Cormorant nebo Dawson's Olive; oblíbené jsou kombinace černé s oranžovou, olivové a světlé. Nahoď daleko, nech klesnout (počítej vteřiny a zkoušej různé hloubky) a stahuj trhaně – dlouhé rychlé tahy, nebo krátké s pauzou, kdy často přijde záběr. Podle hloubky volíš plovoucí, intermediální nebo potápivou šňůru; přiseká se stažením šňůry, ne zvednutím prutu."
     },
     "buzzer": {
       "n": "Buzzer (kukla pakomára)",
       "k": "buzzer",
       "vel": "háček 12–16",
-      "odkazy": [],
+      "odkazy": [
+        {
+          "o": "Czech Nymph",
+          "u": "https://www.czechnymph.cz/cz/e-shop/umele-musky/pakomari"
+        }
+      ],
       "info": "Štíhlá nymfa napodobující kuklu pakomára. Pakomáři se na nádržích líhnou skoro celý rok a jsou pro pstruhy i lipany stálou potravou. Loví se pomalu – na plovoucí šňůře s dlouhým jemným návazcem, často pod indikátorem nebo jen s velmi pomalým stahováním (např. „osmičkou“), aby nymfa visela v hloubce, kde se ryby drží. Záběry bývají prudké, takže příliš slabý návazec může prasknout. Hodí se i v kombinaci s mokrou muškou nebo mini-lurem na odbočce."
     }
   }
